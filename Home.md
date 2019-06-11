@@ -2,7 +2,7 @@ Welcome to the Rekrut wiki! Rekrut is a chrome extension for scraping linkedin p
 
 If you want to help improve the node traversal code I have provided the tree figures for reference within the [documentation](https://github.com/DrakenWan/Rekrut/tree/master/documentation) folder.
 
-## Experience Section
+## Reference for the tree figures in _documentation_ folder
 ![experience section traversal tree](https://github.com/DrakenWan/Rekrut/blob/master/documentation/experience-node-traversal.png)  
 The above diagram's root label is actually the class name of the node. After that I have not bothered to check for id or class because I am using the DOM node attributes to traverse. I have however provided some weird attributes within labels which I will explain using the above diagram as reference.
 * If a label is succeeded by a <code>#</code> or a <code> . </code>. The text after these two symbols will be the node's ID or className respectively.
