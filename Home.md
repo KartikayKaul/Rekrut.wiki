@@ -1,9 +1,9 @@
 Welcome to the Rekrut wiki! Rekrut is a chrome extension for scraping linkedin profile pages to extract viable information for recruiters. The chrome extension makes use of nodejs library and mongodb. There are several internal dependencies as well. The server facility is provided inside the 'testing' folder of the repository. Separate it when you download the repo.
 
-If you want to help improve the node traversal code I have provided the tree figures for reference within the [documentation](https://github.com/DrakenWan/Rekrut/tree/master/documentation) folder.
+If you want to help improve the node traversal code I have provided the tree figures for reference within the [documentation](extension/documentation) folder.
 
 ## Reference for the tree figures in _documentation_ folder
-![experience section traversal tree](https://github.com/DrakenWan/Rekrut/blob/master/documentation/experience-node-traversal.png)  
+![experience section traversal tree](extension/documentation/experience-node-traversal.png)  
 The above diagram's root label is actually the class name of the node. After that I have not bothered to check for id or class because I am using the DOM node attributes to traverse. I have however provided some weird attributes within labels which I will explain using the above diagram as reference.
 * If a label is succeeded by a <code>#</code> or a <code> . </code>. The text after these two symbols will be the node's ID or className respectively.
 * Do you see the two children <code>li</code> and <code>div</code> of <code>ul</code> have numerical figures 1.1 and 1.2 within parenthesis? That is actually representing that the nodes that we will traverse within a ul list can be either<code>li</code> or <code>div</code>
